@@ -1,6 +1,6 @@
-# OctoAcme Personas
+# OctoAcme — Roles and Personas (Expanded)
 
-This document defines typical roles and responsibilities used in OctoAcme project docs and exercises.
+This file expands the existing personas with additional cross-functional roles that influence project delivery, reliability, security, and customer outcomes.
 
 ---
 
@@ -75,7 +75,49 @@ Project Managers coordinate delivery activities, manage schedules, risks, and co
 
 ---
 
-## How these personas are used in the exercise
-- Use these persona definitions to frame scenarios and sample interactions in the Skills Exercise.
-- Each persona can be used as a persona prompt for Copilot Spaces to shape role-specific guidance.
+## Expanded Personas
 
+The following personas are commonly required for safe, reliable delivery but are not always listed in core project documentation. Adding these roles clarifies ownership for non-feature work (releases, reliability, security, analytics, accessibility) and improves cross-functional handoffs.
+
+- Release Engineer / Release Manager
+  - Responsibilities: Own release pipelines, deploy strategy, rollback plans, and release checklists. Coordinate staging/production verifications and post-deploy smoke tests.
+  - Interaction: Works closely with PM, Developers, QA, and DevOps; escalates deployment risks to the Product Lead and Sponsor as needed.
+
+- DevOps / Platform Engineer
+  - Responsibilities: Maintain CI/CD, infrastructure-as-code, environment stability, and deployment automation.
+  - Interaction: Supports Developers and Release Engineer; advises PM on technical constraints and timelines.
+
+- Site Reliability / Observability Engineer (SRE)
+  - Responsibilities: Define SLIs/SLOs, set up monitoring and alerting, own incident postmortems and operational runbooks.
+  - Interaction: Partners with Developers and QA on reliability requirements; informs Product Lead and PM of operational risks.
+
+- Security Lead / Security Champion
+  - Responsibilities: Conduct threat assessments, ensure security scans are run, review changes for security impact, and own security-related mitigation tasks.
+  - Interaction: Collaborates with Developers and PM on release gating for security items; escalates critical issues to Security on-call and Product Lead.
+
+- Data Analyst / Measurement Lead
+  - Responsibilities: Define and instrument success metrics, validate analytic signals, and provide reporting for experiments and releases.
+  - Interaction: Works with Product Manager to set KPIs and with Developers to instrument telemetry; informs retrospectives and product decisions.
+
+- UX / Design Lead (or Researcher)
+  - Responsibilities: Own user experience validation, research, accessibility checks, and design handoffs.
+  - Interaction: Partners with Product Manager on acceptance criteria; provides design assets and research findings to Developers and QA.
+
+- Accessibility Specialist
+  - Responsibilities: Review features for accessibility compliance and recommend fixes or acceptance criteria.
+  - Interaction: Works with UX, QA, and Developers; flags issues to PM and Product Lead if accessibility risks affect release.
+
+- QA Lead / Test Owner
+  - Responsibilities: Define test strategy, coordinate manual QA when needed, and own acceptance test coverage and release sign-off for quality.
+  - Interaction: Works with Developers and PM for acceptance criteria and with Release Engineer for release readiness.
+
+- Compliance / Privacy Officer
+  - Responsibilities: Ensure regulatory requirements are considered, review data handling, and own documentation for audits.
+  - Interaction: Engages during planning and release; escalates blockers to PM and Sponsor.
+
+- Customer Success / Support Liaison
+  - Responsibilities: Provide customer impact insights, help draft communications, and own support runbooks and post-release monitoring of customer issues.
+  - Interaction: Works with PMs and Product Lead to prioritize fixes and craft stakeholder communications.
+
+### Suggested placement
+Add an "Expanded Personas" section to docs/octoacme-roles-and-personas.md (this file) and cross-link to role-specific checklists in docs/ for release, observability, security, and measurement.
